@@ -15,7 +15,7 @@ I'm a public-health professional and PMP®-certified project manager connecting 
 ## Featured projects
 
 - 🧬 **[umgc-bioinformatics](https://github.com/AdaAda-dev/umgc-bioinformatics)** — Graduate bioinformatics computing from BIFS 614 (UMGC): Phred quality scoring, k-mer counting, VCF variant data, and a FASTQ → FASTA converter, in Python.
-- 🌫️ **[air-quality-nasal-microbiome-capstone](https://github.com/AdaAda-dev/air-quality-nasal-microbiome-capstone)** — My BIOT 670I capstone (UMGC, team of five, mentor Dr. Jabbour): designing a study of how air quality affects the nose's microbial community. My component: laboratory coordination & dataset management.
+- 🌫️ **[air-quality-nasal-microbiome-capstone](https://github.com/AdaAda-dev/air-quality-nasal-microbiome-capstone)** — My BIOT 670I capstone (UMGC, team of five): designing a study of how air quality affects the nose's microbial community. My component: laboratory coordination & dataset management.
 - 🤖 **[ai-ml-projects](https://github.com/AdaAda-dev/ai-ml-projects)** — Python builds and ML notebooks from my GoMyCode training: a chatbot, speech-recognition and face-detection apps, a telecom churn-prediction app, and the core machine-learning workflow.
 - 📊 **[data-visualisation](https://github.com/AdaAda-dev/data-visualisation)** — Data visualisation with Python (matplotlib, pandas).
 
